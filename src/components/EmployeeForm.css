@@ -1,0 +1,149 @@
+
+.employee-form-section {
+  background: #303336;
+  border: 1px solid #414144;
+  border-radius: 16px;
+  padding: 27px;
+  margin-bottom: 30px;
+}
+
+.form-heading {
+  margin-bottom: 25px;
+}
+
+.form-heading h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #F5F1F2;
+  font-size: 21px;
+  margin-bottom: 7px;
+}
+
+.form-heading h2 svg {
+  color: #B69AA5;
+}
+
+.form-heading p {
+  color: #AAA2A5;
+  font-size: 12px;
+}
+
+.form-error {
+  background: #482F36;
+  color: #F0B6C1;
+  border: 1px solid #80515E;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.employee-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  color: #D8CDD1;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  height: 46px;
+  background: #252729;
+  border: 1px solid #49494C;
+  border-radius: 9px;
+  padding: 0 13px;
+  color: #F5F1F2;
+  outline: none;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #B69AA5;
+  box-shadow: 0 0 0 3px rgba(182, 154, 165, 0.12);
+}
+
+.form-group input::placeholder {
+  color: #777276;
+}
+
+.form-group select option {
+  background: #252729;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 27px;
+  padding-top: 22px;
+  border-top: 1px solid #414144;
+}
+
+.cancel-btn,
+.save-btn {
+  height: 43px;
+  padding: 0 18px;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.cancel-btn {
+  background: transparent;
+  border: 1px solid #555155;
+  color: #C5BFC2;
+}
+
+.cancel-btn:hover {
+  background: #414144;
+}
+
+.save-btn {
+  background: #B69AA5;
+  border: 1px solid #B69AA5;
+  color: #252729;
+}
+
+.save-btn:hover {
+  background: #C9ADB8;
+}
+
+@media (max-width: 600px) {
+  .employee-form-section {
+    padding: 18px;
+  }
+
+  .employee-form-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .cancel-btn,
+  .save-btn {
+    justify-content: center;
+    width: 100%;
+  }
+}

@@ -1,0 +1,53 @@
+
+[
+  {
+    "id": "demo-1",
+    "name": "Sarah Ahmed",
+    "email": "sarah.demo101@gmail.com",
+    "department": "IT",
+    "position": "Software Developer",
+    "phone": "03001234567",
+    "status": "Active",
+    "dateJoined": "2026-11-01T10:00:00.000Z"
+  },
+  {
+    "id": "demo-2",
+    "name": "Ali Hassan",
+    "email": "ali.demo102@gmail.com",
+    "department": "HR",
+    "position": "HR Manager",
+    "phone": "03012345678",
+    "status": "Active",
+    "dateJoined": "2026-11-03T10:00:00.000Z"
+  },
+  {
+    "id": "demo-3",
+    "name": "Ayesha Khan",
+    "email": "ayesha.demo103@gmail.com",
+    "department": "Marketing",
+    "position": "Marketing Executive",
+    "phone": "03123456789",
+    "status": "Active",
+    "dateJoined": "2026-11-05T10:00:00.000Z"
+  },
+  {
+    "id": "demo-4",
+    "name": "Usman Tariq",
+    "email": "usman.demo104@gmail.com",
+    "department": "Finance",
+    "position": "Financial Analyst",
+    "phone": "03214567890",
+    "status": "Inactive",
+    "dateJoined": "2026-10-15T10:00:00.000Z"
+  },
+  {
+    "id": "demo-5",
+    "name": "Hira Malik",
+    "email": "hira.demo105@gmail.com",
+    "department": "Design",
+    "position": "UI/UX Designer",
+    "phone": "03331234567",
+    "status": "Active",
+    "dateJoined": "2026-10-20T10:00:00.000Z"
+  }
+]

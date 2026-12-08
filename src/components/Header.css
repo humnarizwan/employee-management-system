@@ -1,0 +1,122 @@
+
+.top-header {
+  height: 85px;
+  width: 100%;
+  padding: 0 35px;
+  background: #303336;
+  border-bottom: 1px solid #414144;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-left,
+.header-right,
+.admin-profile {
+  display: flex;
+  align-items: center;
+}
+
+.header-left {
+  gap: 13px;
+}
+
+.header-logo {
+  width: 45px;
+  height: 45px;
+  border-radius: 13px;
+  background: #B69AA5;
+  color: #252729;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-left h2 {
+  font-size: 23px;
+  color: #F5F1F2;
+}
+
+.header-left h2 span {
+  color: #B69AA5;
+}
+
+.header-left p {
+  color: #AAA2A5;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  margin-top: 3px;
+}
+
+.header-right {
+  gap: 25px;
+}
+
+.notification-btn {
+  width: 42px;
+  height: 42px;
+  background: #3A3D40;
+  color: #D8C9CF;
+  border: 1px solid #49494C;
+  border-radius: 12px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notification-dot {
+  width: 8px;
+  height: 8px;
+  background: #B69AA5;
+  border-radius: 50%;
+  position: absolute;
+  top: 8px;
+  right: 9px;
+}
+
+.admin-profile {
+  gap: 11px;
+}
+
+.admin-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #B69AA5;
+  color: #252729;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.admin-info h4 {
+  font-size: 13px;
+  color: #F5F1F2;
+}
+
+.admin-info p {
+  font-size: 11px;
+  color: #AAA2A5;
+  margin-top: 3px;
+}
+
+.admin-profile > svg {
+  color: #AAA2A5;
+}
+
+@media (max-width: 600px) {
+  .top-header {
+    padding: 0 15px;
+  }
+
+  .header-right {
+    gap: 12px;
+  }
+
+  .admin-info,
+  .admin-profile > svg {
+    display: none;
+  }
+}

@@ -1,0 +1,256 @@
+
+.employee-table-section {
+  background: #303336;
+  border: 1px solid #414144;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 35px;
+}
+
+.table-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 23px;
+}
+
+.table-heading h2 {
+  color: #F5F1F2;
+  font-size: 21px;
+  margin-bottom: 6px;
+}
+
+.table-heading p {
+  color: #AAA2A5;
+  font-size: 12px;
+}
+
+.employee-count {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #493840;
+  color: #D5B2C0;
+  padding: 10px 13px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.employee-controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 22px;
+}
+
+.employee-search {
+  height: 45px;
+  max-width: 380px;
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #252729;
+  border: 1px solid #49494C;
+  border-radius: 9px;
+  padding: 0 13px;
+  color: #AAA2A5;
+}
+
+.employee-search:focus-within {
+  border-color: #B69AA5;
+}
+
+.employee-search input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #F5F1F2;
+  font-size: 12px;
+}
+
+.employee-search input::placeholder {
+  color: #777276;
+}
+
+.employee-filter select {
+  width: 220px;
+  height: 45px;
+  background: #252729;
+  border: 1px solid #49494C;
+  border-radius: 9px;
+  padding: 0 12px;
+  color: #F5F1F2;
+  outline: none;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.employee-filter select:focus {
+  border-color: #B69AA5;
+}
+
+.employee-filter option {
+  background: #252729;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 760px;
+}
+
+.employee-table th {
+  text-align: left;
+  padding: 15px 12px;
+  color: #948C90;
+  font-size: 10px;
+  letter-spacing: 0.8px;
+  border-bottom: 1px solid #49494C;
+}
+
+.employee-table td {
+  padding: 16px 12px;
+  color: #D8CDD1;
+  font-size: 12px;
+  border-bottom: 1px solid #414144;
+}
+
+.employee-table tbody tr {
+  transition: 0.2s;
+}
+
+.employee-table tbody tr:hover {
+  background: #383B3E;
+}
+
+.employee-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-weight: 600;
+  color: #F5F1F2;
+}
+
+.employee-avatar {
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: #493840;
+  color: #D5B2C0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.employee-status {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.status-active {
+  background: #294237;
+  color: #9BD0AE;
+}
+
+.status-inactive {
+  background: #493840;
+  color: #D5B2C0;
+}
+
+.employee-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.employee-actions button {
+  width: 33px;
+  height: 33px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.edit-employee-btn {
+  background: #3D3543;
+  color: #C4AED2;
+  border: 1px solid #594B61;
+}
+
+.edit-employee-btn:hover {
+  background: #594B61;
+}
+
+.delete-employee-btn {
+  background: #482F36;
+  color: #E3A0AB;
+  border: 1px solid #70444E;
+}
+
+.delete-employee-btn:hover {
+  background: #70444E;
+}
+
+.empty-employees {
+  text-align: center;
+  padding: 45px 15px;
+  color: #AAA2A5;
+}
+
+.empty-employees svg {
+  margin-bottom: 12px;
+  color: #B69AA5;
+}
+
+.empty-employees h3 {
+  color: #F5F1F2;
+  margin-bottom: 7px;
+}
+
+.empty-employees p {
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .employee-table-section {
+    padding: 17px;
+  }
+
+  .table-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .employee-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .employee-search {
+    max-width: none;
+    width: 100%;
+  }
+
+  .employee-filter select {
+    width: 100%;
+  }
+}
